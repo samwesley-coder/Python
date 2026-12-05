@@ -1,0 +1,12 @@
+#Ler um número inteiro e mostrar sua tabuada
+n = int(input('Digite o número da tabuada:'))
+print (f'{n} + 1 = 2')
+print (f'{n} + 2 = 3')
+print (f'{n} + 3 = 4')
+print (f'{n} + 4 = 5')
+print (f'{n} + 5 = 6')
+print (f'{n} + 6 = 7')
+print (f'{n} + 7 = 8')
+print (f'{n} + 8 = 9')
+print (f'{n} + 9 = 10')
+print (f'{n} + 10 = 11')
