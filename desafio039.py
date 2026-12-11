@@ -1,3 +1,6 @@
+# Aqui é necessário fazer uma importação do módulo padrão datetime com a função date para termos acesso da atual
+# Da função date eu posso utilizar o atributo year. Para estudar ele é só ir em: https://docs.python.org/3/library/datetime.html#module-datetime
+# Aqui é necessário conhecimentos de condicionais e condicionais aninhadas
 from datetime import date
 atual = date.today().year
 nasc = int(input('Ano de nascimento: '))
