@@ -27,3 +27,6 @@ print("""FORMAS DE PAGAMENTO
 [ 4 ] 3x ou mais no cartão""")
 opção = int(input('Qual é a opção? '))
 
+
+
+
