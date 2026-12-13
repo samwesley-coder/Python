@@ -17,7 +17,7 @@
 # O modelo dele faz mais sentido, pois a chance do programa dar errado é menor.
 # Se eu digitar qualquer coisa em pagamento que não seja as opções que existem no if e elifs ele sempre retorna o print do último elif.
 
-# Código do Guanabara:
+# Código do Guanabara que evita os erros do programa com as respostas do usuário
 
 preço = float(input('Preço das compras: R$'))
 print("""FORMAS DE PAGAMENTO
