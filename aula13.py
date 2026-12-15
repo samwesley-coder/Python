@@ -21,9 +21,14 @@
 #    print(c)
 # print('FIM')
 # terceiro exemplo de prática abaixo
-i = int(input('Início: '))
-f = int(input('FIM: '))
-p = int(input('Passo: '))
-for c in range(i, f+1, p):
-    print(c)
+#i = int(input('Início: '))
+#f = int(input('FIM: '))
+#p = int(input('Passo: '))
+#for c in range(i, f+1, p):
+#    print(c)
+#print('FIM')
+# quarto exemplo de prática abaixo
+for c in range(0, 3):
+    n = int(input('Digite um numero: '))
 print('FIM')
+# Este último exemplo nos permite repetir o input da variável n até 3 vezes.
